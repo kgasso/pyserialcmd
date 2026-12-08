@@ -1,3 +1,0 @@
-#red solid on
-cmd = [0xA0, 0x01, 0x01, 0xA2]
-cmd = bytearray(cmd)

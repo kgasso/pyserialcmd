@@ -1,0 +1,2 @@
+# beep loud constant on
+A0 04 01 A5

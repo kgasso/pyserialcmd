@@ -1,3 +1,0 @@
-#green off
-cmd = [0xA0, 0x02, 0x00, 0xA2]
-cmd = bytearray(cmd)

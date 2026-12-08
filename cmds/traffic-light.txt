@@ -1,0 +1,13 @@
+# traffic light sequence: green, then yellow, then red
+
+A0 02 01 A3   # green on solid
+sleep 2
+A0 02 00 A2   # green off
+
+A0 03 01 A4   # yellow on solid
+sleep 1
+A0 03 00 A3   # yellow off
+
+A0 01 01 A2   # red on solid
+sleep 3
+A0 01 00 A1   # red off

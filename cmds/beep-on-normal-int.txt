@@ -1,0 +1,2 @@
+# beep normal intermittent on
+A0 04 01 D8
