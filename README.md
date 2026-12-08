@@ -1,5 +1,5 @@
 # pyserialcmd
-Small python script to send a command file to a serial device. I originally wrote this to send scripted commands to a serial-controlled tower light (in my case an ANDONT Stack LED USB Tower Light).
+Small python script to send hex commands to a serial device. I originally wrote this to send scripted commands to a serial-controlled tower light (in my case an ANDONT Stack LED USB Tower Light).
 
 **STEP 1:** Install required modules (pyserial)
 
